@@ -1,6 +1,6 @@
 import { Router } from 'express';
-import { usersUpload } from '../config/multer';
 import AuthController from '@/controllers/authController';
+import { usersUpload } from '@/config/multer';
 
 export const authRouter = Router();
 
