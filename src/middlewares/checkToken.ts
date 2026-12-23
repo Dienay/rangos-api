@@ -21,7 +21,7 @@ const checkToken = async (req: Request, res: Response, next: NextFunction) => {
       return next(new NotFound('Entity token error.'));
     }
 
-    next();
+    return next();
   } catch (error) {
     return next(new UnauthorizedError('Invalid token'));
   }
