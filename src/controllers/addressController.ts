@@ -92,7 +92,7 @@ class AddressController {
         });
       }
 
-      const address = entity.address.find((addr: IAddress) => addr.id.toString() === addressId);
+      const address = entity.address.find((addr: IAddress) => addr._id.toString() === addressId);
 
       if (!address) {
         return res.status(404).json({
@@ -124,7 +124,7 @@ class AddressController {
         });
       }
 
-      const address = entity.address.findIndex((addr: IAddress) => addr.id.toString() === addressId);
+      const address = entity.address.findIndex((addr: IAddress) => addr._id.toString() === addressId);
 
       if (address === -1) {
         return res.status(404).json({

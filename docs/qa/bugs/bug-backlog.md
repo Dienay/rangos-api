@@ -22,6 +22,7 @@
 | [BUG-011](#bug-011) | Middleware     | parseJsonFields não interrompe execução  | Média      | Média      | 🔴 Aberto    |
 | [BUG-012](#bug-012) | Products       | Rotas de escrita sem autenticação        | Crítica    | Alta       | 🔴 Aberto    |
 | [BUG-013](#bug-013) | Orders         | Todas as rotas sem autenticação          | Crítica    | Alta       | 🔴 Aberto    |
+| [BUG-014](#bug-014) | Tooling        | Configuração inválida do ESLint          | Média      | Alta       | 🟢 Corrigido |
 
 - **Total: 13 bugs · 4 críticos · 0 corrigidos · 13 abertos**
 
@@ -321,3 +322,26 @@ Nenhuma rota do módulo exige autenticação. Qualquer pessoa pode criar, consul
 
 **Resultado esperado** → `401 Unauthorized`
 **Resultado atual** → `201 Created / 200 OK / 200 OK (acesso cruzado)`
+
+---
+
+## Tooling
+
+---
+
+### BUG-014
+
+- **Configuração inválida do ESLint impede o lint**
+
+| Campo             | Detalhe                                                              |
+| ----------------- | -------------------------------------------------------------------- |
+| **Módulo**        | Tooling — `.eslintrc.json`                                           |
+| **Severidade**    | Média                                                                |
+| **Status**        | 🟢 Corrigido                                                         |
+| **Encontrado em** | Execução de `npm run lint`                                           |
+| **Report**        | [BUG-014-eslint-invalid-config.md](BUG-014-eslint-invalid-config.md) |
+
+A regra `no-underscore-dangle` recebe opções que não existem (`argsIgnorePattern`, `varsIgnorePattern`, `properties`). O ESLint rejeita a configuração e não analisa nenhum arquivo.
+
+**Resultado esperado** → ESLint analisa os arquivos do projeto
+**Resultado atual** → `Configuration for rule "no-underscore-dangle" is invalid`
