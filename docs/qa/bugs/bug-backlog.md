@@ -22,7 +22,7 @@
 | [BUG-011](#bug-011) | Middleware     | parseJsonFields não interrompe execução  | Média      | Média      | 🔴 Aberto    |
 | [BUG-012](#bug-012) | Products       | Rotas de escrita sem autenticação        | Crítica    | Alta       | 🔴 Aberto    |
 | [BUG-013](#bug-013) | Orders         | Todas as rotas sem autenticação          | Crítica    | Alta       | 🔴 Aberto    |
-| [BUG-014](#bug-014) | Tooling        | Configuração inválida do ESLint          | Média      | Alta       | 🔴 Aberto    |
+| [BUG-014](#bug-014) | Tooling        | Configuração inválida do ESLint          | Média      | Alta       | 🟢 Corrigido |
 
 - **Total: 13 bugs · 4 críticos · 0 corrigidos · 13 abertos**
 
@@ -337,7 +337,7 @@ Nenhuma rota do módulo exige autenticação. Qualquer pessoa pode criar, consul
 | ----------------- | -------------------------------------------------------------------- |
 | **Módulo**        | Tooling — `.eslintrc.json`                                           |
 | **Severidade**    | Média                                                                |
-| **Status**        | 🔴 Aberto                                                            |
+| **Status**        | 🟢 Corrigido                                                         |
 | **Encontrado em** | Execução de `npm run lint`                                           |
 | **Report**        | [BUG-014-eslint-invalid-config.md](BUG-014-eslint-invalid-config.md) |
 

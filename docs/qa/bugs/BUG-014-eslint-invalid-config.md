@@ -6,7 +6,7 @@
 | **Módulo**         | Tooling — `.eslintrc.json`              |
 | **Severidade**     | Média                                   |
 | **Prioridade**     | Alta                                    |
-| **Status**         | 🔴 Aberto                               |
+| **Status**         | 🟢 Corrigido                            |
 | **Encontrado em**  | —                                       |
 | **Encontrado por** | Execução de `npm run lint` (2026-12-23) |
 
